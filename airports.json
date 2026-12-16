@@ -1,0 +1,794 @@
+{
+  "ADL": {
+    "iata": "ADL",
+    "city": "Adelaide",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "AKL": {
+    "iata": "AKL",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "region": "oceania"
+  },
+  "AMD": {
+    "iata": "AMD",
+    "city": "Ahmedabad",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "AMS": {
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "region": "europe"
+  },
+  "ATH": {
+    "iata": "ATH",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "europe"
+  },
+  "ATQ": {
+    "iata": "ATQ",
+    "city": "Amritsar",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "BCN": {
+    "iata": "BCN",
+    "city": "Barcelona",
+    "country": "Spain",
+    "region": "europe"
+  },
+  "BKI": {
+    "iata": "BKI",
+    "city": "Kota Kinabalu",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "BKK": {
+    "iata": "BKK",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "BLR": {
+    "iata": "BLR",
+    "city": "Bengaluru",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "BNE": {
+    "iata": "BNE",
+    "city": "Brisbane",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "BOM": {
+    "iata": "BOM",
+    "city": "Mumbai",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "BPN": {
+    "iata": "BPN",
+    "city": "Balikpapan",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "BRU": {
+    "iata": "BRU",
+    "city": "Brussels",
+    "country": "Belgium",
+    "region": "europe"
+  },
+  "BWN": {
+    "iata": "BWN",
+    "city": "Brunei",
+    "country": "Brunei",
+    "region": "southeast-asia"
+  },
+  "CAN": {
+    "iata": "CAN",
+    "city": "Guangzhou",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "CCU": {
+    "iata": "CCU",
+    "city": "Kolkata",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "CDG": {
+    "iata": "CDG",
+    "city": "Paris",
+    "country": "France",
+    "region": "europe"
+  },
+  "CEB": {
+    "iata": "CEB",
+    "city": "Cebu",
+    "country": "Philippines",
+    "region": "southeast-asia"
+  },
+  "CEI": {
+    "iata": "CEI",
+    "city": "Chiang Rai",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "CGK": {
+    "iata": "CGK",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "CGO": {
+    "iata": "CGO",
+    "city": "Zhengzhou",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "CHC": {
+    "iata": "CHC",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "region": "oceania"
+  },
+  "CJB": {
+    "iata": "CJB",
+    "city": "Coimbatore",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "CJU": {
+    "iata": "CJU",
+    "city": "Jeju",
+    "country": "South Korea",
+    "region": "east-asia"
+  },
+  "CKG": {
+    "iata": "CKG",
+    "city": "Chongqing",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "CMB": {
+    "iata": "CMB",
+    "city": "Colombo",
+    "country": "Sri Lanka",
+    "region": "south-asia"
+  },
+  "CNS": {
+    "iata": "CNS",
+    "city": "Cairns",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "CNX": {
+    "iata": "CNX",
+    "city": "Chiang Mai",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "COK": {
+    "iata": "COK",
+    "city": "Kochi",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "CPH": {
+    "iata": "CPH",
+    "city": "Copenhagen",
+    "country": "Denmark",
+    "region": "europe"
+  },
+  "CSX": {
+    "iata": "CSX",
+    "city": "Changsha",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "CXR": {
+    "iata": "CXR",
+    "city": "Nha Trang",
+    "country": "Vietnam",
+    "region": "southeast-asia"
+  },
+  "DAC": {
+    "iata": "DAC",
+    "city": "Dhaka",
+    "country": "Bangladesh",
+    "region": "south-asia"
+  },
+  "DAD": {
+    "iata": "DAD",
+    "city": "Da Nang",
+    "country": "Vietnam",
+    "region": "southeast-asia"
+  },
+  "DEL": {
+    "iata": "DEL",
+    "city": "Delhi",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "DPS": {
+    "iata": "DPS",
+    "city": "Denpasar (Bali)",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "DRW": {
+    "iata": "DRW",
+    "city": "Darwin",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "DVO": {
+    "iata": "DVO",
+    "city": "Davao",
+    "country": "Philippines",
+    "region": "southeast-asia"
+  },
+  "DXB": {
+    "iata": "DXB",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "region": "middle-east"
+  },
+  "EWR": {
+    "iata": "EWR",
+    "city": "New York (Newark)",
+    "country": "United States",
+    "region": "americas"
+  },
+  "FCO": {
+    "iata": "FCO",
+    "city": "Rome",
+    "country": "Italy",
+    "region": "europe"
+  },
+  "FOC": {
+    "iata": "FOC",
+    "city": "Fuzhou",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "FRA": {
+    "iata": "FRA",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "region": "europe"
+  },
+  "FUK": {
+    "iata": "FUK",
+    "city": "Fukuoka",
+    "country": "Japan",
+    "region": "east-asia"
+  },
+  "HAK": {
+    "iata": "HAK",
+    "city": "Haikou",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "HAN": {
+    "iata": "HAN",
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "region": "southeast-asia"
+  },
+  "HDY": {
+    "iata": "HDY",
+    "city": "Hat Yai",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "HGH": {
+    "iata": "HGH",
+    "city": "Hangzhou",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "HKG": {
+    "iata": "HKG",
+    "city": "Hong Kong",
+    "country": "Hong Kong SAR",
+    "region": "east-asia"
+  },
+  "HKT": {
+    "iata": "HKT",
+    "city": "Phuket",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "HND": {
+    "iata": "HND",
+    "city": "Tokyo (Haneda)",
+    "country": "Japan",
+    "region": "east-asia"
+  },
+  "HYD": {
+    "iata": "HYD",
+    "city": "Hyderabad",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "IAH": {
+    "iata": "IAH",
+    "city": "Houston",
+    "country": "United States",
+    "region": "americas"
+  },
+  "ICN": {
+    "iata": "ICN",
+    "city": "Seoul (Incheon)",
+    "country": "South Korea",
+    "region": "east-asia"
+  },
+  "IPH": {
+    "iata": "IPH",
+    "city": "Ipoh",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "IST": {
+    "iata": "IST",
+    "city": "Istanbul",
+    "country": "Turkiye",
+    "region": "europe"
+  },
+  "JFK": {
+    "iata": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "region": "americas"
+  },
+  "JNB": {
+    "iata": "JNB",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "region": "africa"
+  },
+  "KBR": {
+    "iata": "KBR",
+    "city": "Kota Bharu",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "KBV": {
+    "iata": "KBV",
+    "city": "Krabi",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "KCH": {
+    "iata": "KCH",
+    "city": "Kuching",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "KIX": {
+    "iata": "KIX",
+    "city": "Osaka",
+    "country": "Japan",
+    "region": "east-asia"
+  },
+  "KJT": {
+    "iata": "KJT",
+    "city": "Kertajati",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "KMG": {
+    "iata": "KMG",
+    "city": "Kunming",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "KNO": {
+    "iata": "KNO",
+    "city": "Medan",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "KTM": {
+    "iata": "KTM",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "region": "south-asia"
+  },
+  "KUA": {
+    "iata": "KUA",
+    "city": "Kuantan",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "KUL": {
+    "iata": "KUL",
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "KWE": {
+    "iata": "KWE",
+    "city": "Guiyang",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "LAX": {
+    "iata": "LAX",
+    "city": "Los Angeles",
+    "country": "United States",
+    "region": "americas"
+  },
+  "LBJ": {
+    "iata": "LBJ",
+    "city": "Labuan Bajo",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "LGK": {
+    "iata": "LGK",
+    "city": "Langkawi",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "LGW": {
+    "iata": "LGW",
+    "city": "London (Gatwick)",
+    "country": "United Kingdom",
+    "region": "europe"
+  },
+  "LHR": {
+    "iata": "LHR",
+    "city": "London (Heathrow)",
+    "country": "United Kingdom",
+    "region": "europe"
+  },
+  "LOP": {
+    "iata": "LOP",
+    "city": "Lombok",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "MAA": {
+    "iata": "MAA",
+    "city": "Chennai",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "MAD": {
+    "iata": "MAD",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "europe"
+  },
+  "MAN": {
+    "iata": "MAN",
+    "city": "Manchester",
+    "country": "United Kingdom",
+    "region": "europe"
+  },
+  "MDC": {
+    "iata": "MDC",
+    "city": "Manado",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "MEL": {
+    "iata": "MEL",
+    "city": "Melbourne",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "MFM": {
+    "iata": "MFM",
+    "city": "Macau",
+    "country": "Macao SAR",
+    "region": "east-asia"
+  },
+  "MKZ": {
+    "iata": "MKZ",
+    "city": "Malacca",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "MLE": {
+    "iata": "MLE",
+    "city": "Male",
+    "country": "Maldives",
+    "region": "south-asia"
+  },
+  "MNL": {
+    "iata": "MNL",
+    "city": "Manila",
+    "country": "Philippines",
+    "region": "southeast-asia"
+  },
+  "MUC": {
+    "iata": "MUC",
+    "city": "Munich",
+    "country": "Germany",
+    "region": "europe"
+  },
+  "MXP": {
+    "iata": "MXP",
+    "city": "Milan",
+    "country": "Italy",
+    "region": "europe"
+  },
+  "NGO": {
+    "iata": "NGO",
+    "city": "Nagoya",
+    "country": "Japan",
+    "region": "east-asia"
+  },
+  "NKG": {
+    "iata": "NKG",
+    "city": "Nanjing",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "NNG": {
+    "iata": "NNG",
+    "city": "Nanning",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "NRT": {
+    "iata": "NRT",
+    "city": "Tokyo (Narita)",
+    "country": "Japan",
+    "region": "east-asia"
+  },
+  "OKA": {
+    "iata": "OKA",
+    "city": "Okinawa",
+    "country": "Japan",
+    "region": "east-asia"
+  },
+  "PDG": {
+    "iata": "PDG",
+    "city": "Padang",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "PEK": {
+    "iata": "PEK",
+    "city": "Beijing",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "PEN": {
+    "iata": "PEN",
+    "city": "Penang",
+    "country": "Malaysia",
+    "region": "southeast-asia"
+  },
+  "PER": {
+    "iata": "PER",
+    "city": "Perth",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "PKU": {
+    "iata": "PKU",
+    "city": "Pekanbaru",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "PKX": {
+    "iata": "PKX",
+    "city": "Beijing (Daxing)",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "PLM": {
+    "iata": "PLM",
+    "city": "Palembang",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "PNH": {
+    "iata": "PNH",
+    "city": "Phnom Penh",
+    "country": "Cambodia",
+    "region": "southeast-asia"
+  },
+  "PNK": {
+    "iata": "PNK",
+    "city": "Pontianak",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "PUS": {
+    "iata": "PUS",
+    "city": "Busan",
+    "country": "South Korea",
+    "region": "east-asia"
+  },
+  "PVG": {
+    "iata": "PVG",
+    "city": "Shanghai",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "REP": {
+    "iata": "REP",
+    "city": "Siem Reap",
+    "country": "Cambodia",
+    "region": "southeast-asia"
+  },
+  "RGN": {
+    "iata": "RGN",
+    "city": "Yangon",
+    "country": "Myanmar",
+    "region": "southeast-asia"
+  },
+  "SEA": {
+    "iata": "SEA",
+    "city": "Seattle",
+    "country": "United States",
+    "region": "americas"
+  },
+  "SFO": {
+    "iata": "SFO",
+    "city": "San Francisco",
+    "country": "United States",
+    "region": "americas"
+  },
+  "SGN": {
+    "iata": "SGN",
+    "city": "Ho Chi Minh City",
+    "country": "Vietnam",
+    "region": "southeast-asia"
+  },
+  "SHE": {
+    "iata": "SHE",
+    "city": "Shenyang",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "SIN": {
+    "iata": "SIN",
+    "city": "Singapore",
+    "country": "Singapore",
+    "region": "southeast-asia"
+  },
+  "SRG": {
+    "iata": "SRG",
+    "city": "Semarang",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "SUB": {
+    "iata": "SUB",
+    "city": "Surabaya",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "SWA": {
+    "iata": "SWA",
+    "city": "Shantou",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "SYD": {
+    "iata": "SYD",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "SZX": {
+    "iata": "SZX",
+    "city": "Shenzhen",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "TAO": {
+    "iata": "TAO",
+    "city": "Qingdao",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "TFU": {
+    "iata": "TFU",
+    "city": "Chengdu",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "TJQ": {
+    "iata": "TJQ",
+    "city": "Belitung",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "TPE": {
+    "iata": "TPE",
+    "city": "Taipei",
+    "country": "Taiwan",
+    "region": "east-asia"
+  },
+  "TRV": {
+    "iata": "TRV",
+    "city": "Trivandrum",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "TRZ": {
+    "iata": "TRZ",
+    "city": "Tiruchirappalli",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "TSN": {
+    "iata": "TSN",
+    "city": "Tianjin",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "UPG": {
+    "iata": "UPG",
+    "city": "Makassar",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "USM": {
+    "iata": "USM",
+    "city": "Koh Samui",
+    "country": "Thailand",
+    "region": "southeast-asia"
+  },
+  "VIE": {
+    "iata": "VIE",
+    "city": "Vienna",
+    "country": "Austria",
+    "region": "europe"
+  },
+  "VTZ": {
+    "iata": "VTZ",
+    "city": "Visakhapatnam",
+    "country": "India",
+    "region": "south-asia"
+  },
+  "WSI": {
+    "iata": "WSI",
+    "city": "Western Sydney",
+    "country": "Australia",
+    "region": "oceania"
+  },
+  "WUH": {
+    "iata": "WUH",
+    "city": "Wuhan",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "XIY": {
+    "iata": "XIY",
+    "city": "Xi'an",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "XMN": {
+    "iata": "XMN",
+    "city": "Xiamen",
+    "country": "China",
+    "region": "east-asia"
+  },
+  "YIA": {
+    "iata": "YIA",
+    "city": "Yogyakarta",
+    "country": "Indonesia",
+    "region": "southeast-asia"
+  },
+  "ZRH": {
+    "iata": "ZRH",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "region": "europe"
+  }
+}
